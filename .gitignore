@@ -1,0 +1,40 @@
+# ============================================================
+# BankBridge - .gitignore
+# Rule: never version binaries, generated data or secrets.
+# ============================================================
+
+# --- COBOL build output (rebuilt by `make build`) -----------
+bin/
+*.o
+*.so
+*.lst
+
+# --- Generated data (rebuilt by `make seed`) ----------------
+*.dat
+*.idx
+*.db
+
+# --- Java / Maven -------------------------------------------
+target/
+
+# --- Secrets (Anthropic API key, certificates) --------------
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# --- Python (seed generators) -------------------------------
+__pycache__/
+.venv/
+
+# --- IDE / OS / WSL noise -----------------------------------
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+
+# --- Logs ---------------------------------------------------
+*.log
