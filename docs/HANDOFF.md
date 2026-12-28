@@ -5,7 +5,7 @@
 ## Où j'en suis
 
 - **Version :** V1 — Le pont
-- **Semaine :** S00 — séance 1 faite ; séance longue partie 1 faite (arborescence + `.gitignore`)
+- **Semaine :** S00 — séance 1 et séance longue faites, reste le journal
 - **Épic :** A — Le système hérité (COBOL)
 - **Dernier tag poussé :** aucun
 - **Prochain jalon :** A — `v0.1-cobol` (fin S06) — le legacy tient debout
@@ -14,20 +14,17 @@
 
 ## Prochaine étape
 
-**S00 · Séance longue, partie 2** — `docs/ARCHITECTURE.md` : vue d'ensemble, schéma ASCII,
-rôle des dossiers, état honnête, pourquoi un pont plutôt qu'une réécriture.
-- Commit prévu : `docs: add architecture overview`
+**S00 · Séance journal** — `docs/JOURNAL.md` : pourquoi ce projet, où je vais, ce que je ne sais pas encore.
+- Commit prévu : `docs: start engineering journal`
 
-**Ensuite :** S00 · Séance journal — `docs/JOURNAL.md` (`docs: start engineering journal`).
+**Ensuite :** S01 · Séance 1 — `cobol/src/HELLO.cbl` (`feat(cobol): add compilable hello world program`).
 
 ## Dernière séance
 
-- **Carte :** S00 · Séance longue (partie 1) — arborescence et `.gitignore`
-- **Commit poussé :** `00a8c64` — `chore: scaffold repository structure and gitignore`
-- **Ce que j'ai compris :** `.gitkeep` est une convention (Git ne suit que des fichiers) ;
-  `.gitignore` = ne versionner que ce qui ne se régénère pas ; `!motif` = exception ;
-  `git check-ignore -v -n` pour tester ; `git add` sans `.` n'ajoute rien ;
-  sur z/OS, sources, copylib et load modules sont dans des PDS séparés (copylib en SYSLIB).
+- **Carte :** S00 · Séance longue (partie 2) — `docs/ARCHITECTURE.md`
+- **Commit poussé :** `f315f0d` — `docs: add architecture overview`
+- **Ce que j'ai compris :** client, API, pont, programme COBOL, fichier ; le pont lance un programme
+  compilé et lit son code retour (0 / 4 / 8) ; vérifier un fichier avec `grep` et `wc -l`.
 
 ## Points bloquants
 
