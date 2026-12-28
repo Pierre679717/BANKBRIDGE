@@ -5,7 +5,7 @@
 ## Où j'en suis
 
 - **Version :** V1 — Le pont
-- **Semaine :** S00 — séance 1 et séance longue faites, reste le journal
+- **Semaine :** S01 — à commencer (S00 terminée)
 - **Épic :** A — Le système hérité (COBOL)
 - **Dernier tag poussé :** aucun
 - **Prochain jalon :** A — `v0.1-cobol` (fin S06) — le legacy tient debout
@@ -14,17 +14,16 @@
 
 ## Prochaine étape
 
-**S00 · Séance journal** — `docs/JOURNAL.md` : pourquoi ce projet, où je vais, ce que je ne sais pas encore.
-- Commit prévu : `docs: start engineering journal`
+**S01 · Séance 1** — `cobol/src/HELLO.cbl` : les 4 divisions, compilé avec `cobc -x`.
+- Commit prévu : `feat(cobol): add compilable hello world program`
 
-**Ensuite :** S01 · Séance 1 — `cobol/src/HELLO.cbl` (`feat(cobol): add compilable hello world program`).
+**Ensuite :** S01 · Séance 2 — `cobol/Makefile` (`build(cobol): add makefile with build and clean targets`).
 
 ## Dernière séance
 
-- **Carte :** S00 · Séance longue (partie 2) — `docs/ARCHITECTURE.md`
-- **Commit poussé :** `f315f0d` — `docs: add architecture overview`
-- **Ce que j'ai compris :** client, API, pont, programme COBOL, fichier ; le pont lance un programme
-  compilé et lit son code retour (0 / 4 / 8) ; vérifier un fichier avec `grep` et `wc -l`.
+- **Carte :** S00 · Séance journal — `docs/JOURNAL.md`
+- **Commit poussé :** `e34bcae` — `docs: start engineering journal`
+- **Ce que j'ai compris :** `>` écrase un fichier, `>>` ajoute à la fin ; mes 6 points de départ sont dans le journal.
 
 ## Points bloquants
 
